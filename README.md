@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Nitin Yadav 👋</h1>
 
 <p align="center">
-  <b>B.Tech CSE Student @ VIT Bhopal | Building AI-powered products & scalable backend systems</b>
+  <b>🚀 Passionate about building AI-powered products, scalable backend systems, and data-driven applications that solve real-world problems.</b>
 </p>
 
 <p align="center">
@@ -12,14 +12,21 @@
 
 ---
 
-### 🧭 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech in Computer Science (Class of 2027), VIT Bhopal
-- 🛠️ I build full-stack products, ML pipelines, and dabble in cheminformatics
-- 🧩 Solved 150+ problems on LeetCode
-- 🚀 Actively exploring roles in **Product Management**, **Business Analytics**, and **Quant/Tech**
-- 🏆 Regular hackathon participant
+🎓 Final-year Computer Science student at VIT Bhopal
 
+💡 Interested in AI, Backend Engineering, Product Thinking, and Data Analytics
+
+🚀 Love turning ideas into real products
+
+🧠 Solved 150+ LeetCode problems
+
+🏆 Hackathon participant
+
+🌱 Currently learning LLM applications and scalable system design
+
+📫 Reach me: nitin.y2309@gmail.com
 ---
 
 ### 🧰 Tech Stack
@@ -59,13 +66,5 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nitin-2807&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitin-2807&layout=compact&hide_border=true" />
-</p>
-
----
 
 <p align="center"><i>Open to Product Management, Business Analytics & Software Engineering internships — let's connect!</i></p>
