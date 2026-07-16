@@ -54,7 +54,6 @@
 | **Crop Disease Detection** | Plant disease classifier using deep learning with Grad-CAM explainability for model transparency | PyTorch, CNN, Grad-CAM |
 | **Battery Health Prediction** | ML model predicting automotive battery health from synthetic sensor data | Python, Scikit-learn |
 
-> 📌 *Pin these on your profile (Customize your pins) so they show above the fold.*
 
 ---
 
