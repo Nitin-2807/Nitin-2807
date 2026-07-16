@@ -65,6 +65,9 @@
 - Product & Business Analytics
 
 ---
+## 🐍 Contribution Graph
+
+![snake gif](https://github.com/Nitin-2807/Nitin-2807/blob/output/github-contribution-grid-snake.svg)
 
 
 <p align="center"><i>Open to Product Management, Business Analytics & Software Engineering internships — let's connect!</i></p>
